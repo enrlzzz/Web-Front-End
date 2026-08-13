@@ -17,15 +17,42 @@
     {
         document.body.style.backgroundColor = color_white;
     }
+
+    function vermelho(red)
+    {
+            document.body.style.backgroundColor = red;
+    }
+
+    function verde(green)
+    {
+        document.body.style.backgroundColor = green;
+    }
+
+    function azul(blue)
+    {
+            document.body.style.backgroundColor = blue;
+    }
+
+    function amarelo(yellow)
+    {
+            document.body.style.backgroundColor = yellow;
+    }
 </script>
 </head>
 <body>
     
+<h1>Formulário Web</h1>
+<h2>Escolha uma das cores abaixo ou mude o tema da página: </h2>
+
+<button onclick="vermelho('red')">Modo Vermelho</button>
+<button onclick="verde('green')">Modo Verde</button>
+<button onclick="azul('blue')">Modo Azul</button>
+<button onclick="amarelo('yellow')">Modo Amarelo</button>
 <button onclick="black('black')">Dark mode</button>    
 <button onclick="light('white')">Light mode</button>
 
 
 
 
-</body>
+</body> 
 </html>
